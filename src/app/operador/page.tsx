@@ -6,6 +6,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Plus, Recycle, Camera, List, LogOut, PlayCircle, MapPin, Calendar } from "lucide-react";
 import Link from "next/link";
+import { Badge } from "@/components/ui/badge"
+
 
 export default function OperatorDashboard() {
   return (
